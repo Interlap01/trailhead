@@ -1,0 +1,29 @@
+name: Trailhead
+options:
+  deploymentTarget:
+    iOS: '18.0'
+targets:
+  Trailhead:
+    type: application
+    platform: iOS
+    sources: [Trailhead]
+    info:
+      path: Trailhead/Info.plist
+      properties:
+        CFBundleDisplayName: Trailhead
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+          UISceneConfigurations:
+            UIWindowSceneSessionRoleApplication:
+              - UISceneConfigurationName: Default
+                UISceneDelegateClassName: $(PRODUCT_MODULE_NAME).SceneDelegate
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: run.mobai.demo.trailhead
+      SWIFT_VERSION: '6.0'
+      GENERATE_INFOPLIST_FILE: NO
+schemes:
+  Trailhead:
+    build:
+      targets:
+        Trailhead: all
